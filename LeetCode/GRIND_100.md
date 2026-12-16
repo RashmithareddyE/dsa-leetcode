@@ -74,7 +74,7 @@ Track your progress on the Grind 100 coding interview preparation list.
 
 ### 📂 Backtracking & Search
 - [x] [Permutations](./Python/Medium/46. Permutations/)
-- [x] [Subsets](./Python/Medium/Subsets/)
+- [x] [Subsets](./Python/Medium/78. Subsets/)
 - [ ] Combination Sum
 - [ ] Word Search
 - [ ] Generate Parentheses
