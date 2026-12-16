@@ -2,6 +2,7 @@ class Solution:
     def subsetsWithDup(self, nums: list[int]) -> list[list[int]]:
         result=[]
         ans=[]
+        nums
         def solve(i):
             if i==len(nums):
                 result.append(ans.copy())
