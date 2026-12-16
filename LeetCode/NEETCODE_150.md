@@ -3,7 +3,7 @@
 Track your progress on the NeetCode 150 roadmap practice problems.
 
 ## Progress
-- **Completed:** 6 / 150 (4.0%)
+- **Completed:** 7 / 150 (4.7%)
 
 ---
 
@@ -101,7 +101,7 @@ Track your progress on the NeetCode 150 roadmap practice problems.
 - [x] [Subsets](./Python/Medium/78. Subsets/)
 - [ ] Combination Sum
 - [ ] Permutations
-- [ ] Subsets II
+- [x] [Subsets II](./Python/Medium/Subsets II/)
 - [ ] Combination Sum II
 - [ ] Word Search
 - [ ] Palindrome Partitioning
