@@ -52,7 +52,7 @@ Track your progress on the Striver's SDE Sheet top interview problems.
 - [ ] Palindrome Partitioning
 - [ ] Permutations
 - [x] [N-Queens](./Python/Hard/51. N-Queens/)
-- [x] [Sudoku Solver](./Java/Hard/Sudoku Solver/)
+- [x] [Sudoku Solver](./Java/Hard/37. Sudoku Solver/)
 - [ ] Word Break
 
 ### 📂 Binary Search
