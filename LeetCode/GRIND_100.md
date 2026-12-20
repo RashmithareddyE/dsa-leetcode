@@ -3,7 +3,7 @@
 Track your progress on the Grind 100 coding interview preparation list.
 
 ## Progress
-- **Completed:** 13 / 100 (13.0%)
+- **Completed:** 14 / 100 (14.0%)
 
 ---
 
@@ -76,7 +76,7 @@ Track your progress on the Grind 100 coding interview preparation list.
 - [x] [Permutations](./Python/Medium/46. Permutations/)
 - [x] [Subsets](./Python/Medium/78. Subsets/)
 - [ ] Combination Sum
-- [ ] Word Search
+- [x] [Word Search](./Java/Medium/Word Search/)
 - [ ] Generate Parentheses
 - [x] [Search a 2D Matrix](./Python/Medium/74. Search a 2D Matrix/)
 - [ ] Search a 2D Matrix II

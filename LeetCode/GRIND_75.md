@@ -3,7 +3,7 @@
 Track your progress on the Grind 75 coding interview preparation list.
 
 ## Progress
-- **Completed:** 4 / 75 (5.3%)
+- **Completed:** 5 / 75 (6.7%)
 
 ---
 
@@ -70,7 +70,7 @@ Track your progress on the Grind 75 coding interview preparation list.
 - [ ] Set Matrix Zeroes
 - [x] [Spiral Matrix](./Python/Medium/54. Spiral Matrix/)
 - [ ] Rotate Image
-- [ ] Word Search
+- [x] [Word Search](./Java/Medium/Word Search/)
 
 ### 📂 String
 - [x] [Longest Substring Without Repeating Characters](./Python/Medium/3. Longest Substring Without Repeating Characters/)
