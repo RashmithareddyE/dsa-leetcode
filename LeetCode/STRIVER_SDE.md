@@ -3,7 +3,7 @@
 Track your progress on the Striver's SDE Sheet top interview problems.
 
 ## Progress
-- **Completed:** 9 / 76 (11.8%)
+- **Completed:** 10 / 76 (13.2%)
 
 ---
 
@@ -49,7 +49,7 @@ Track your progress on the Striver's SDE Sheet top interview problems.
 ### 📂 Greedy & Backtracking
 - [x] [Combination Sum](./Python/Medium/Combination Sum/)
 - [ ] Combination Sum II
-- [ ] Palindrome Partitioning
+- [x] [Palindrome Partitioning](./Python/Medium/Palindrome Partitioning/)
 - [ ] Permutations
 - [x] [N-Queens](./Python/Hard/51. N-Queens/)
 - [x] [Sudoku Solver](./Java/Hard/37. Sudoku Solver/)
